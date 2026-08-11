@@ -11,19 +11,19 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://raw.githubusercontent.com/vains-Sofia/ios-distribute/master/ipa/iis-ios.ipa</string>
+					<string>https://raw.githubusercontent.com/vains-Sofia/ios-distribute/main/ipa/iis-ios.ipa</string>
 				</dict>
 				<dict>
 					<key>kind</key>
 					<string>display-image</string>
 					<key>url</key>
-					<string>https://raw.githubusercontent.com/vains-Sofia/ios-distribute/master/images/display.png</string>
+					<string>https://raw.githubusercontent.com/vains-Sofia/ios-distribute/main/images/display.png</string>
 				</dict>
 				<dict>
 					<key>kind</key>
 					<string>full-size-image</string>
 					<key>url</key>
-					<string>https://raw.githubusercontent.com/vains-Sofia/ios-distribute/master/images/display.png</string>
+					<string>https://raw.githubusercontent.com/vains-Sofia/ios-distribute/main/images/display.png</string>
 				</dict>
 			</array>
 			<key>metadata</key>
@@ -37,7 +37,7 @@
 				<key>platform-identifier</key>
 				<string>com.apple.platform.iphoneos</string>
 				<key>title</key>
-				<string>开发运行管理</string>
+				<string>HBuilder</string>
 			</dict>
 		</dict>
 	</array>
