@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文件下载</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f5f7fa;
+        }
+        .download-btn {
+            padding: 14px 36px;
+            font-size: 18px;
+            background: #1677ff;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .download-btn:hover {
+            background: #4096ff;
+        }
+    </style>
+</head>
+<body>
+    <!-- 修改href为你的文件地址 -->
+    <a href="itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/vains-Sofia/ios-distribute/main/manifest.plist">
+        <button class="download-btn">点击下载</button>
+    </a>
+</body>
+</html>
